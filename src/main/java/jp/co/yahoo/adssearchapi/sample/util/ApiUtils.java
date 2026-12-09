@@ -7,7 +7,7 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Optional;
 import java.util.ResourceBundle;
-import jp.co.yahoo.adssearchapi.v20.AdsApiClient;
+import jp.co.yahoo.adssearchapi.v21.AdsApiClient;
 
 /**
  * Utility method collection for Java Sample Program.

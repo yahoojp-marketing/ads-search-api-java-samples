@@ -3,12 +3,12 @@
  */
 package jp.co.yahoo.adssearchapi.sample.util;
 
-import jp.co.yahoo.adssearchapi.v20.model.AdGroupAdServiceValue;
-import jp.co.yahoo.adssearchapi.v20.model.AdGroupCriterionServiceValue;
-import jp.co.yahoo.adssearchapi.v20.model.AdGroupServiceValue;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategyServiceValue;
-import jp.co.yahoo.adssearchapi.v20.model.CampaignServiceValue;
-import jp.co.yahoo.adssearchapi.v20.model.PageFeedAssetSetServiceValue;
+import jp.co.yahoo.adssearchapi.v21.model.AdGroupAdServiceValue;
+import jp.co.yahoo.adssearchapi.v21.model.AdGroupCriterionServiceValue;
+import jp.co.yahoo.adssearchapi.v21.model.AdGroupServiceValue;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategyServiceValue;
+import jp.co.yahoo.adssearchapi.v21.model.CampaignServiceValue;
+import jp.co.yahoo.adssearchapi.v21.model.PageFeedAssetSetServiceValue;
 
 import java.util.ArrayList;
 import java.util.List;

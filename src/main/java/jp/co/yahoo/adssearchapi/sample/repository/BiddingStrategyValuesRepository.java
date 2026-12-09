@@ -6,9 +6,9 @@ package jp.co.yahoo.adssearchapi.sample.repository;
 import java.util.ArrayList;
 import java.util.List;
 import jp.co.yahoo.adssearchapi.sample.util.ValuesHolder;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategy;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategyServiceType;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategyServiceValue;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategy;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategyServiceType;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategyServiceValue;
 
 /**
  * Utility method collection for Java Sample Program.

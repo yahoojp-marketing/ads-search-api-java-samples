@@ -10,16 +10,16 @@ import java.util.List;
 import jp.co.yahoo.adssearchapi.sample.repository.ValuesRepositoryFacade;
 import jp.co.yahoo.adssearchapi.sample.util.ApiUtils;
 import jp.co.yahoo.adssearchapi.sample.util.ValuesHolder;
-import jp.co.yahoo.adssearchapi.v20.api.BiddingStrategyServiceApi;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategy;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategyServiceBiddingScheme;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategyServiceMaximizeClicksBiddingScheme;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategyServiceOperation;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategyServiceSelector;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategyServiceTargetCpaBiddingScheme;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategyServiceTargetRoasBiddingScheme;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategyServiceType;
-import jp.co.yahoo.adssearchapi.v20.model.BiddingStrategyServiceValue;
+import jp.co.yahoo.adssearchapi.v21.api.BiddingStrategyServiceApi;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategy;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategyServiceBiddingScheme;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategyServiceMaximizeClicksBiddingScheme;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategyServiceOperation;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategyServiceSelector;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategyServiceTargetCpaBiddingScheme;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategyServiceTargetRoasBiddingScheme;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategyServiceType;
+import jp.co.yahoo.adssearchapi.v21.model.BiddingStrategyServiceValue;
 
 /**
  * example BiddingStrategyService operation and Utility method collection.
