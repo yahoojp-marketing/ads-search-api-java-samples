@@ -9,17 +9,17 @@ import jp.co.yahoo.adssearchapi.sample.basic.campaign.CampaignServiceSample;
 import jp.co.yahoo.adssearchapi.sample.repository.ValuesRepositoryFacade;
 import jp.co.yahoo.adssearchapi.sample.util.ApiUtils;
 import jp.co.yahoo.adssearchapi.sample.util.ValuesHolder;
-import jp.co.yahoo.adssearchapi.v20.api.CampaignCriterionServiceApi;
-import jp.co.yahoo.adssearchapi.v20.model.CampaignCriterion;
-import jp.co.yahoo.adssearchapi.v20.model.CampaignCriterionServiceCriterion;
-import jp.co.yahoo.adssearchapi.v20.model.CampaignCriterionServiceCriterionType;
-import jp.co.yahoo.adssearchapi.v20.model.CampaignCriterionServiceKeyword;
-import jp.co.yahoo.adssearchapi.v20.model.CampaignCriterionServiceKeywordMatchType;
-import jp.co.yahoo.adssearchapi.v20.model.CampaignCriterionServiceOperation;
-import jp.co.yahoo.adssearchapi.v20.model.CampaignCriterionServiceSelector;
-import jp.co.yahoo.adssearchapi.v20.model.CampaignCriterionServiceUse;
-import jp.co.yahoo.adssearchapi.v20.model.CampaignCriterionServiceValue;
-import jp.co.yahoo.adssearchapi.v20.model.CampaignServiceType;
+import jp.co.yahoo.adssearchapi.v21.api.CampaignCriterionServiceApi;
+import jp.co.yahoo.adssearchapi.v21.model.CampaignCriterion;
+import jp.co.yahoo.adssearchapi.v21.model.CampaignCriterionServiceCriterion;
+import jp.co.yahoo.adssearchapi.v21.model.CampaignCriterionServiceCriterionType;
+import jp.co.yahoo.adssearchapi.v21.model.CampaignCriterionServiceKeyword;
+import jp.co.yahoo.adssearchapi.v21.model.CampaignCriterionServiceKeywordMatchType;
+import jp.co.yahoo.adssearchapi.v21.model.CampaignCriterionServiceOperation;
+import jp.co.yahoo.adssearchapi.v21.model.CampaignCriterionServiceSelector;
+import jp.co.yahoo.adssearchapi.v21.model.CampaignCriterionServiceUse;
+import jp.co.yahoo.adssearchapi.v21.model.CampaignCriterionServiceValue;
+import jp.co.yahoo.adssearchapi.v21.model.CampaignServiceType;
 
 /**
  * example CampaignService operation and Utility method collection.

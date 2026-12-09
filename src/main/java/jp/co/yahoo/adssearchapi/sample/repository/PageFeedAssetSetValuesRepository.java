@@ -1,8 +1,8 @@
 package jp.co.yahoo.adssearchapi.sample.repository;
 
 import jp.co.yahoo.adssearchapi.sample.util.ValuesHolder;
-import jp.co.yahoo.adssearchapi.v20.model.PageFeedAssetSet;
-import jp.co.yahoo.adssearchapi.v20.model.PageFeedAssetSetServiceValue;
+import jp.co.yahoo.adssearchapi.v21.model.PageFeedAssetSet;
+import jp.co.yahoo.adssearchapi.v21.model.PageFeedAssetSetServiceValue;
 
 import java.util.ArrayList;
 import java.util.List;

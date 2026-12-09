@@ -11,13 +11,13 @@ import jp.co.yahoo.adssearchapi.sample.basic.adgroup.AdGroupServiceSample;
 import jp.co.yahoo.adssearchapi.sample.repository.ValuesRepositoryFacade;
 import jp.co.yahoo.adssearchapi.sample.util.ApiUtils;
 import jp.co.yahoo.adssearchapi.sample.util.ValuesHolder;
-import jp.co.yahoo.adssearchapi.v20.api.AdGroupBidMultiplierServiceApi;
-import jp.co.yahoo.adssearchapi.v20.model.AdGroupBidMultiplier;
-import jp.co.yahoo.adssearchapi.v20.model.AdGroupBidMultiplierServiceOperation;
-import jp.co.yahoo.adssearchapi.v20.model.AdGroupBidMultiplierServicePlatformType;
-import jp.co.yahoo.adssearchapi.v20.model.AdGroupBidMultiplierServiceSelector;
-import jp.co.yahoo.adssearchapi.v20.model.AdGroupBidMultiplierServiceValue;
-import jp.co.yahoo.adssearchapi.v20.model.CampaignServiceType;
+import jp.co.yahoo.adssearchapi.v21.api.AdGroupBidMultiplierServiceApi;
+import jp.co.yahoo.adssearchapi.v21.model.AdGroupBidMultiplier;
+import jp.co.yahoo.adssearchapi.v21.model.AdGroupBidMultiplierServiceOperation;
+import jp.co.yahoo.adssearchapi.v21.model.AdGroupBidMultiplierServicePlatformType;
+import jp.co.yahoo.adssearchapi.v21.model.AdGroupBidMultiplierServiceSelector;
+import jp.co.yahoo.adssearchapi.v21.model.AdGroupBidMultiplierServiceValue;
+import jp.co.yahoo.adssearchapi.v21.model.CampaignServiceType;
 
 /**
  * example AdGroupBidMultiplierService operation and Utility method collection.
